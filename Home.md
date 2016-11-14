@@ -2,6 +2,7 @@ Welcome to the kickfire_ruby wiki!
 
 
 ## Data Definition
+```json
 {
 "CID":"5294435",
 "name":"Terminus Software, LLC",
@@ -30,3 +31,4 @@ Welcome to the kickfire_ruby wiki!
 "confidence":85,
 "isISP":0
 }
+```
