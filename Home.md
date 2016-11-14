@@ -1,7 +1,7 @@
 Welcome to the kickfire_ruby wiki!
 
 
-## Data Definition
+### Sample Data in JSON
 ```json
 {
 "CID":"5294435",
